@@ -267,7 +267,7 @@ footer{margin-top:80px;border-top:4px solid #000;box-shadow:0 -3px 0 var(--org);
 <section id="highlights"><div class="wrap">
   <div class="sec-head">
     <div><p class="kick">Start here</p><h2>Shop highlights</h2></div>
-    <p>The FX Bundle, the BASSLINE instrument and EQ-4 FREE — current versions, straight from the panel.</p>
+    <p>The FX Bundle, the BEASTLINE instrument and EQ-4 FREE — current versions, straight from the panel.</p>
   </div>
   <div class="feat">
     <article class="fcard">
@@ -280,12 +280,12 @@ footer{margin-top:80px;border-top:4px solid #000;box-shadow:0 -3px 0 var(--org);
       </div>
     </article>
     <article class="fcard">
-      <div class="ph"><img src="assets/bassline.jpg?v=20261227b" alt="BASSLINE v2.0.13 plugin panel"><span class="tag">Instrument · v2.0.13</span></div>
+      <div class="ph"><img src="assets/beastline.jpg?v=20261227c" alt="BEASTLINE v2.0.14 plugin panel"><span class="tag">Instrument · v2.0.14</span></div>
       <div class="fbody">
-        <h3>BASSLINE</h3>
-        <p>Bass instrument v2.0.13 — BASSLINE and POWER tabs, cutoff/resonance/drive/glide/decay/sub, gorilla behind the hazard stripe.</p>
+        <h3>BEASTLINE</h3>
+        <p>Bass instrument v2.0.14 (formerly BASSLINE) — BEASTLINE and POWER tabs, cutoff/resonance/drive/glide/decay/sub, gorilla behind the hazard stripe.</p>
         <div class="frow"><div class="price">$19+<small>pay what you want</small></div>
-        <button class="btn btn-org" data-add="bassline">Add to cart</button></div>
+        <button class="btn btn-org" data-add="beastline">Add to cart</button></div>
       </div>
     </article>
     <article class="fcard" id="eq4free">
@@ -304,7 +304,7 @@ footer{margin-top:80px;border-top:4px solid #000;box-shadow:0 -3px 0 var(--org);
 <section id="shop"><div class="wrap">
   <div class="sec-head">
     <div><p class="kick">Full range</p><h2>Shop</h2></div>
-    <p>The 12-plugin FX Bundle plus BASSLINE and EQ-4 FREE, current versions. Click a panel to see it up close.</p>
+    <p>The 12-plugin FX Bundle plus BEASTLINE and EQ-4 FREE, current versions. Click a panel to see it up close.</p>
   </div>
   <div class="toolbar" id="filters">
     <button class="chip" data-f="all" aria-pressed="true">All</button>
@@ -346,7 +346,7 @@ footer{margin-top:80px;border-top:4px solid #000;box-shadow:0 -3px 0 var(--org);
     </div>
     <div class="foot-links">
       <a href="https://8800719818926.gumroad.com/l/urcmsw" target="_blank" rel="noopener">FX Bundle on Gumroad ↗</a>
-      <a href="https://8800719818926.gumroad.com/l/bassline" target="_blank" rel="noopener">BASSLINE on Gumroad ↗</a>
+      <a href="https://8800719818926.gumroad.com/l/bassline" target="_blank" rel="noopener">BEASTLINE on Gumroad ↗</a>
       <a href="https://8800719818926.gumroad.com/l/nbqjdz" target="_blank" rel="noopener">EQ-4 FREE on Gumroad ↗</a>
       <a href="#shop">All plugins ↑</a>
     </div>
@@ -379,7 +379,7 @@ footer{margin-top:80px;border-top:4px solid #000;box-shadow:0 -3px 0 var(--org);
 <script>
 var GUM = {
   bundle:"https://8800719818926.gumroad.com/l/urcmsw",
-  bassline:"https://8800719818926.gumroad.com/l/bassline",
+  beastline:"https://8800719818926.gumroad.com/l/bassline",
   eq4:"https://8800719818926.gumroad.com/l/nbqjdz"
 };
 var PRODUCTS = [
@@ -419,8 +419,8 @@ var PRODUCTS = [
  {id:"fxhub",name:"FX HUB",ver:"v1.5.10",cat:"fx",img:"fxhub.jpg",inBundle:true,
   desc:"SD-card one-shot sampler with CURRENT/BANK displays, FILES list, pitch, start, decay, level, reverb and delay. 16 built-in FX included.",
   feats:["SD sampler", "16 built-in FX", "Banks"]},
- {id:"bassline",name:"BASSLINE",ver:"v2.0.13",cat:"inst",img:"bassline.jpg",price:19,priceLabel:"$19+",sub:"pay what you want",buy:GUM.bassline,tag:"Instrument",
-  desc:"Bass instrument with BASSLINE and POWER tabs: cutoff, resonance, drive, glide, decay, sub, tone, level, punch and env — gorilla panel, column-wise Q-Links.",
+ {id:"beastline",name:"BEASTLINE",ver:"v2.0.14",cat:"inst",img:"beastline.jpg",price:19,priceLabel:"$19+",sub:"pay what you want",buy:GUM.beastline,tag:"Instrument",
+  desc:"Bass instrument (formerly BASSLINE — same plugin, your presets and projects load as before) with BEASTLINE and POWER tabs: cutoff, resonance, drive, glide, decay, sub, tone, level, punch and env — gorilla panel, column-wise Q-Links.",
   feats:["Bass instrument","Gorilla panel","Q-Links"]},
  {id:"eq4",name:"EQ-4 FREE",ver:"v1.1.19",cat:"fx",img:"eq4.jpg",price:0,priceLabel:"$0+",sub:"free download",buy:GUM.eq4,tag:"Free",inBundle:true,
   desc:"Free 4-band EQ: LOW, MID 1, MID 2 and HIGH, each gain/freq/Q/on, plus HPF, HPF on/off and output. Also inside the FX Bundle.",
@@ -535,7 +535,7 @@ document.getElementById("openCart").addEventListener("click",function(){
 });
 
 /* marquee + counters */
-var words=["Underdog","12 plugins","MPC standalone","FX Bundle $19+","BASSLINE v2.0.13","EQ-4 FREE v1.1.19","Q-Links","Presets"];
+var words=["Underdog","12 plugins","MPC standalone","FX Bundle $19+","BEASTLINE v2.0.14","EQ-4 FREE v1.1.19","Q-Links","Presets"];
 var half=words.map(function(w){return "<span>"+w+" ✦</span>"}).join("");
 document.getElementById("mq").innerHTML=half+half;
 var reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
