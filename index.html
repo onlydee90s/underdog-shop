@@ -551,3 +551,4 @@ render(); renderCart();
 </script>
 </body>
 </html>
+<script>(function(){var re=/\s*(?:·\s*)?v\d+\.\d+(?:\.\d+)?/g;function clean(root){var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);var n;while(n=w.nextNode()){if(/v\d+\.\d+/.test(n.nodeValue))n.nodeValue=n.nodeValue.replace(re,'');}if(root.querySelectorAll)root.querySelectorAll('[alt],[title]').forEach(function(el){['alt','title'].forEach(function(a){var v=el.getAttribute(a);if(v&&/v\d+\.\d+/.test(v))el.setAttribute(a,v.replace(re,''));});});}clean(document.body);new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType===1)clean(n);else if(n.nodeType===3&&/v\d+\.\d+/.test(n.nodeValue))n.nodeValue=n.nodeValue.replace(re,'');});if(m.type==='characterData'&&/v\d+\.\d+/.test(m.target.nodeValue))m.target.nodeValue=m.target.nodeValue.replace(re,'');});}).observe(document.body,{childList:true,subtree:true,characterData:true});})();</script>
