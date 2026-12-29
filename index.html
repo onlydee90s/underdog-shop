@@ -84,7 +84,7 @@ section{padding:64px 0 10px}
 .sec-head p{color:var(--mut);max-width:30rem;line-height:1.55;margin:0 0 4px auto}
 
 /* FEATURED */
-.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
 .fcard{background:var(--panel);border:3px solid #000;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
 .fcard .ph{position:relative;aspect-ratio:1280/628;overflow:hidden;background:#000}
 .fcard .ph img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
@@ -269,7 +269,7 @@ footer{margin-top:80px;border-top:4px solid #000;box-shadow:0 -3px 0 var(--org);
 <section id="highlights"><div class="wrap">
   <div class="sec-head">
     <div><p class="kick">Start here</p><h2>Shop highlights</h2></div>
-    <p>The FX Bundle, the BEASTLINE instrument and EQ-4 FREE — current versions, straight from the panel.</p>
+    <p>The FX Bundle, BEASTLINE, BOOM-LIMIT and EQ-4 FREE — current versions, straight from the panel.</p>
   </div>
   <div class="feat">
     <article class="fcard">
@@ -290,6 +290,15 @@ footer{margin-top:80px;border-top:4px solid #000;box-shadow:0 -3px 0 var(--org);
         <button class="btn btn-org" data-add="beastline">Add to cart</button></div>
       </div>
     </article>
+    <article class="fcard" id="boom-limit">
+      <div class="ph"><img src="assets/boom-limit.jpg?v=20261229" alt="BOOM-LIMIT plugin panel"><span class="tag free">Free 2 weeks</span></div>
+      <div class="fbody">
+        <h3>BOOM-LIMIT</h3>
+        <p>Brickwall limiter + soft clipper — drive, ceiling, lookahead, release, clip modes and GR metering. MPC standalone + Windows VST3. Free until Jan 12, then $9.</p>
+        <div class="frow"><div class="price">FREE<small>until Jan 12 · then $9</small></div>
+        <button class="btn btn-grn" data-add="boomlimit">Download free</button></div>
+      </div>
+    </article>
     <article class="fcard" id="eq4free">
       <div class="ph"><img src="assets/eq4.jpg?v=20261227b" alt="EQ-4 FREE plugin panel"><span class="tag free">Free</span></div>
       <div class="fbody">
@@ -306,7 +315,7 @@ footer{margin-top:80px;border-top:4px solid #000;box-shadow:0 -3px 0 var(--org);
 <section id="shop"><div class="wrap">
   <div class="sec-head">
     <div><p class="kick">Full range</p><h2>Shop</h2></div>
-    <p>The 12-plugin FX Bundle plus BEASTLINE and EQ-4 FREE, current versions. Click a panel to see it up close.</p>
+    <p>The 12-plugin FX Bundle plus BEASTLINE, BOOM-LIMIT and EQ-4 FREE, current versions. Click a panel to see it up close.</p>
   </div>
   <div class="toolbar" id="filters">
     <button class="chip" data-f="all" aria-pressed="true">All</button>
@@ -329,14 +338,14 @@ footer{margin-top:80px;border-top:4px solid #000;box-shadow:0 -3px 0 var(--org);
     <div class="step"><div class="no">03</div><h3>MPC or Windows</h3><p>Copy the plugins to your MPC card / drive in standalone mode, or run the included Windows VST3 installer, then rescan plugins in Ableton Live or MPC Software. If Windows SmartScreen appears, choose “More info → Run anyway”.</p></div>
     <div class="step"><div class="no">04</div><h3>Twist the Q-Links</h3><p>Parameters are mapped to the Q-Links in panel order, and presets live in the top bar. Effects start on Default/Bypass — pick a preset or switch BYPASS off.</p></div>
   </div>
-  <div class="note"><b>A note on platforms:</b> Underdog is built for <b>MPC standalone</b> first — everything is tested there on real hardware (MPC One+). The FX Bundle, BEASTLINE and EQ-4 FREE include MPC standalone plugins plus a Windows VST3 installer. After installing on Windows, rescan plugins in Ableton Live or MPC Software. Until code signing is in place, Windows SmartScreen may show “More info → Run anyway”. Effects start on Default/Bypass.</div>
+  <div class="note"><b>A note on platforms:</b> Underdog is built for <b>MPC standalone</b> first — everything is tested there on real hardware (MPC One+). The FX Bundle, BEASTLINE, BOOM-LIMIT and EQ-4 FREE include MPC standalone plugins plus a Windows VST3 installer. After installing on Windows, rescan plugins in Ableton Live or MPC Software. Until code signing is in place, Windows SmartScreen may show “More info → Run anyway”. Effects start on Default/Bypass.</div>
 </div></section>
 
 <section id="faq"><div class="wrap">
   <div class="sec-head"><div><p class="kick">Questions</p><h2>FAQ</h2></div></div>
   <div class="faq">
     <details><summary>Which MPC does it run on?</summary><p>The plugins are built and tested on an MPC One+ in standalone mode. That is Underdog’s main platform — panels, Q-Links and presets are laid out for the machine’s screen and knobs, not for a mouse.</p></details>
-    <details><summary>Does it work on Windows?</summary><p>Yes. The FX Bundle, BEASTLINE and EQ-4 FREE include a Windows VST3 installer alongside the MPC standalone plugins. Install with your DAW closed, then rescan VST3 plugins in Ableton Live or MPC Software. If Windows SmartScreen appears, choose “More info → Run anyway”. Effects start on Default/Bypass, so pick a preset or switch BYPASS off.</p></details>
+    <details><summary>Does it work on Windows?</summary><p>Yes. The FX Bundle, BEASTLINE, BOOM-LIMIT and EQ-4 FREE include a Windows VST3 installer alongside the MPC standalone plugins. Install with your DAW closed, then rescan VST3 plugins in Ableton Live or MPC Software. If Windows SmartScreen appears, choose “More info → Run anyway”. Effects start on Default/Bypass, so pick a preset or switch BYPASS off.</p></details>
     <details><summary>What does “pay what you want” mean?</summary><p>You set the price above the minimum. The FX Bundle starts at $19, with $29 suggested — or throw in a little extra if the plugins hit the spot.</p></details>
     <details><summary>Who is behind this?</summary><p>An independent producer building the plugins he needed on his own MPC, sold under the Underdog name on Gumroad.</p></details>
   </div>
@@ -350,6 +359,7 @@ footer{margin-top:80px;border-top:4px solid #000;box-shadow:0 -3px 0 var(--org);
     <div class="foot-links">
       <a href="https://8800719818926.gumroad.com/l/urcmsw" target="_blank" rel="noopener">FX Bundle on Gumroad ↗</a>
       <a href="https://8800719818926.gumroad.com/l/bassline" target="_blank" rel="noopener">BEASTLINE on Gumroad ↗</a>
+      <a href="https://8800719818926.gumroad.com/l/boom-limit" target="_blank" rel="noopener">BOOM-LIMIT on Gumroad ↗</a>
       <a href="https://8800719818926.gumroad.com/l/nbqjdz" target="_blank" rel="noopener">EQ-4 FREE on Gumroad ↗</a>
       <a href="#shop">All plugins ↑</a>
     </div>
@@ -383,6 +393,7 @@ footer{margin-top:80px;border-top:4px solid #000;box-shadow:0 -3px 0 var(--org);
 var GUM = {
   bundle:"https://8800719818926.gumroad.com/l/urcmsw",
   beastline:"https://8800719818926.gumroad.com/l/bassline",
+  boomlimit:"https://8800719818926.gumroad.com/l/boom-limit",
   eq4:"https://8800719818926.gumroad.com/l/nbqjdz"
 };
 var PRODUCTS = [
@@ -425,6 +436,9 @@ var PRODUCTS = [
  {id:"beastline",name:"BEASTLINE",ver:"",cat:"inst",img:"beastline.jpg",price:19,priceLabel:"$19+",sub:"pay what you want",buy:GUM.beastline,tag:"Instrument",
   desc:"Bass instrument (formerly BASSLINE — same plugin, your presets and projects load as before) with BEASTLINE and POWER tabs: cutoff, resonance, drive, glide, decay, sub, tone, level, punch and env — gorilla panel, column-wise Q-Links. Windows VST3 installer included.",
   feats:["Bass instrument","Gorilla panel","Windows VST3 installer included","Q-Links"]},
+ {id:"boomlimit",name:"BOOM-LIMIT",ver:"",cat:"fx",img:"boom-limit.jpg",price:0,priceLabel:"FREE",sub:"free until Jan 12, then $9",buy:GUM.boomlimit,tag:"Free 2 weeks",
+  desc:"Brickwall limiter + soft clipper for boom-bap drums and master bus: drive, ceiling, lookahead, release, clip modes, GR metering and presets. Free until Jan 12, then $9. Windows VST3 installer included.",
+  feats:["Brickwall limiter","Soft clipper","Free until Jan 12","Windows VST3 installer included","Q-Links"]},
  {id:"eq4",name:"EQ-4 FREE",ver:"",cat:"fx",img:"eq4.jpg",price:0,priceLabel:"$0+",sub:"free download",buy:GUM.eq4,tag:"Free",inBundle:true,
   desc:"Free 4-band EQ: LOW, MID 1, MID 2 and HIGH, each gain/freq/Q/on, plus HPF, HPF on/off and output. Also inside the FX Bundle. Windows VST3 installer included.",
   feats:["4 bands","Free","Windows VST3 installer included","Q-Links"]}
@@ -538,7 +552,7 @@ document.getElementById("openCart").addEventListener("click",function(){
 });
 
 /* marquee + counters */
-var words=["Underdog","12 plugins","MPC standalone","Windows VST3","FX Bundle $19+","BEASTLINE","EQ-4 FREE","Q-Links","Presets"];
+var words=["Underdog","12 plugins","MPC standalone","Windows VST3","FX Bundle $19+","BEASTLINE","BOOM-LIMIT FREE","EQ-4 FREE","Q-Links","Presets"];
 var half=words.map(function(w){return "<span>"+w+" ✦</span>"}).join("");
 document.getElementById("mq").innerHTML=half+half;
 var reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
