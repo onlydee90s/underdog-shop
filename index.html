@@ -122,6 +122,8 @@ section{padding:64px 0 10px}
 .add{margin-left:auto;background:var(--panel2);color:var(--ink);border:3px solid #000;border-radius:10px;font-weight:900;padding:9px 15px;box-shadow:4px 4px 0 #000}
 .add.buy{background:var(--org);color:#1a0d00}
 .add:active{transform:translate(2px,2px);box-shadow:2px 2px 0 #000}
+.tut{display:block;text-align:center;margin-top:10px;background:#ff0033;color:#fff;border:3px solid #000;border-radius:10px;font-weight:900;font-size:.95rem;padding:10px 12px;box-shadow:4px 4px 0 #000;text-decoration:none;white-space:nowrap}
+.tut:active{transform:translate(2px,2px);box-shadow:2px 2px 0 #000}
 .empty{grid-column:1/-1;text-align:center;color:var(--mut);padding:48px 20px;border:3px dashed var(--line);border-radius:16px;font-weight:600}
 
 /* SPOTLIGHT */
@@ -306,6 +308,7 @@ footer{margin-top:80px;border-top:4px solid #000;box-shadow:0 -3px 0 var(--org);
         <p>Free 4-band EQ — LOW, MID 1, MID 2, HIGH with gain/freq/Q/on, HPF and output, new left-side decor. Windows VST3 installer included.</p>
         <div class="frow"><div class="price">$0+<small>free download</small></div>
         <button class="btn btn-grn" data-add="eq4">Download free</button></div>
+        <a class="tut" href="https://youtu.be/GBPXLbnUAkM" target="_blank" rel="noopener" aria-label="Watch the EQ-4 FREE tutorial on YouTube">▶ Watch tutorial</a>
       </div>
     </article>
   </div>
@@ -400,37 +403,37 @@ var PRODUCTS = [
  {id:"bundle",name:"FX Bundle",ver:"",cat:"fx",img:"cover.jpg",price:19,priceLabel:"$19+",sub:"$29 suggested",buy:GUM.bundle,tag:"Bestseller",
   desc:"All 12 current panels in one pack: EQ-8, MAG, EQ-4, GLUE, SNAP, VINYL, ECHO, REVERB, FILTER, GATE, CHORUS and FX HUB for MPC standalone. Windows VST3 installer included.",
   feats:["12 plugins","MPC standalone","Windows VST3 installer included","Q-Link mapping","Presets"]},
- {id:"eq8",name:"EQ-8",ver:"",cat:"fx",img:"eq8.jpg",inBundle:true,
+ {id:"eq8",name:"EQ-8",ver:"",cat:"fx",img:"eq8.jpg",inBundle:true,tutorial:"https://youtu.be/0xi0ScK41gg",
   desc:"8-band EQ with input/output, band map and live EQ CURVE display. Each band: type, freq, gain, Q and on/off — surgical sample and bus work.",
   feats:["8 bands", "Live curve", "Q-Links"]},
- {id:"mag",name:"MAG",ver:"",cat:"fx",img:"mag.jpg",inBundle:true,
+ {id:"mag",name:"MAG",ver:"",cat:"fx",img:"mag.jpg",inBundle:true,tutorial:"https://youtu.be/UPlfgA15D8Y",
   desc:"Drive, tape, boom, resample, comp and MAG character in one strip, with GR meter, mix and output. The Underdog signature sound.",
   feats:["Character", "Drive + comp", "Q-Links"]},
- {id:"glue",name:"GLUE",ver:"",cat:"fx",img:"glue.jpg",inBundle:true,
+ {id:"glue",name:"GLUE",ver:"",cat:"fx",img:"glue.jpg",inBundle:true,tutorial:"https://youtu.be/YoSs6AZxSf8",
   desc:"Bus compressor: threshold, ratio, attack, release, make-up, mix, drive and sidechain HPF, with live GR meter. Glues drums and samples together.",
   feats:["Bus comp", "Sidechain HPF", "GR meter"]},
- {id:"snap",name:"SNAP",ver:"",cat:"fx",img:"snap.jpg",inBundle:true,
+ {id:"snap",name:"SNAP",ver:"",cat:"fx",img:"snap.jpg",inBundle:true,tutorial:"https://youtu.be/lSLnjTStTXQ",
   desc:"Transient shaper: attack, sustain, sensitivity, mix, drive and output, with live TRANSIENT envelope display.",
   feats:["Transients", "Live envelope", "Q-Links"]},
- {id:"vinyl",name:"VINYL",ver:"",cat:"fx",img:"vinyl.jpg",inBundle:true,
+ {id:"vinyl",name:"VINYL",ver:"",cat:"fx",img:"vinyl.jpg",inBundle:true,tutorial:"https://youtu.be/Qt6MxlT_H7A",
   desc:"Crackle, noise, hum, wow and age with mix/output and 33 1/3 RPM display — old-record warmth without digging for samples.",
   feats:["Lo-fi", "Crackle + wow", "Q-Links"]},
- {id:"echo",name:"ECHO",ver:"",cat:"fx",img:"echo.jpg",inBundle:true,
+ {id:"echo",name:"ECHO",ver:"",cat:"fx",img:"echo.jpg",inBundle:true,tutorial:"https://youtu.be/UI2ob8sOLgo",
   desc:"Tempo-synced tape echo: time, feedback, tone, wow, drive, mix, output, one-tap division menu, sync and ping-pong.",
   feats:["Delay", "Sync divisions", "Ping-pong"]},
- {id:"reverb",name:"REVERB",ver:"",cat:"fx",img:"reverb.jpg",inBundle:true,
+ {id:"reverb",name:"REVERB",ver:"",cat:"fx",img:"reverb.jpg",inBundle:true,tutorial:"https://youtu.be/DriwkzSzotA",
   desc:"Size, damping, pre-delay, tone, mix and output with live DECAY TAIL display — from a small booth to a huge hall.",
   feats:["Space", "Decay tail", "Q-Links"]},
- {id:"filter",name:"FILTER",ver:"",cat:"fx",img:"filter.jpg",inBundle:true,
+ {id:"filter",name:"FILTER",ver:"",cat:"fx",img:"filter.jpg",inBundle:true,tutorial:"https://youtu.be/ZBKhdz3WOzE",
   desc:"Cutoff, resonance, drive, mix and output with LP/HP/BP type buttons and live RESPONSE curve display.",
   feats:["LP / HP / BP", "Live response", "Drive"]},
- {id:"gate",name:"GATE",ver:"",cat:"fx",img:"gate.jpg",inBundle:true,
+ {id:"gate",name:"GATE",ver:"",cat:"fx",img:"gate.jpg",inBundle:true,tutorial:"https://youtu.be/0l8eR4gM8Ss",
   desc:"Threshold, range, attack, hold, release, sidechain HPF, mix and output, with SC ON — tidy samples and rhythmic chopping.",
   feats:["Noise gate", "Sidechain", "Chop"]},
- {id:"chorus",name:"CHORUS",ver:"",cat:"fx",img:"chorus.jpg",inBundle:true,
+ {id:"chorus",name:"CHORUS",ver:"",cat:"fx",img:"chorus.jpg",inBundle:true,tutorial:"https://youtu.be/YoQ5xbWZpjk",
   desc:"Rate, depth, voices, detune, wow, tone, mix and output — width and movement for keys, guitars and vocals.",
   feats:["Modulation", "Voices", "Width"]},
- {id:"fxhub",name:"FX HUB",ver:"",cat:"fx",img:"fxhub.jpg",inBundle:true,
+ {id:"fxhub",name:"FX HUB",ver:"",cat:"fx",img:"fxhub.jpg",inBundle:true,tutorial:"https://youtu.be/MSqQq5lYLsg",
   desc:"SD-card one-shot sampler with CURRENT/BANK displays, FILES list, pitch, start, decay, level, reverb and delay. 16 built-in FX included.",
   feats:["SD sampler", "16 built-in FX", "Banks"]},
  {id:"beastline",name:"BEASTLINE",ver:"",cat:"inst",img:"beastline.jpg",price:19,priceLabel:"$19+",sub:"pay what you want",buy:GUM.beastline,tag:"Instrument",
@@ -439,7 +442,7 @@ var PRODUCTS = [
  {id:"boomlimit",name:"BOOM-LIMIT",ver:"",cat:"fx",img:"boom-limit.jpg",price:0,priceLabel:"FREE",sub:"free until Jan 12, then $9",buy:GUM.boomlimit,tag:"Free 2 weeks",
   desc:"Brickwall limiter + soft clipper for boom-bap drums and master bus: drive, ceiling, lookahead, release, clip modes, GR metering and presets. Free until Jan 12, then $9. Windows VST3 installer included.",
   feats:["Brickwall limiter","Soft clipper","Free until Jan 12","Windows VST3 installer included","Q-Links"]},
- {id:"eq4",name:"EQ-4 FREE",ver:"",cat:"fx",img:"eq4.jpg",price:0,priceLabel:"$0+",sub:"free download",buy:GUM.eq4,tag:"Free",inBundle:true,
+ {id:"eq4",name:"EQ-4 FREE",ver:"",cat:"fx",img:"eq4.jpg",price:0,priceLabel:"$0+",sub:"free download",buy:GUM.eq4,tag:"Free",inBundle:true,tutorial:"https://youtu.be/GBPXLbnUAkM",
   desc:"Free 4-band EQ: LOW, MID 1, MID 2 and HIGH, each gain/freq/Q/on, plus HPF, HPF on/off and output. Also inside the FX Bundle. Windows VST3 installer included.",
   feats:["4 bands","Free","Windows VST3 installer included","Q-Links"]}
 ];
@@ -469,7 +472,9 @@ function render(){
       +(p.buy
         ? '<button class="add buy" data-add="'+p.id+'">'+(p.price===0?'Download free':'Add to cart')+'</button>'
         : '<button class="add" data-open="'+p.id+'">View panel</button>')
-      +'</div></div></article>');
+      +'</div>'
+      +(p.tutorial ? '<a class="tut" href="'+p.tutorial+'" target="_blank" rel="noopener" aria-label="Watch the '+p.name+' tutorial on YouTube">▶ Watch tutorial</a>' : '')
+      +'</div></article>');
   });
   grid.innerHTML = out.length ? out.join("") :
     '<div class="empty">Nothing under that name. Try “echo” or “glue”, or clear the search.</div>';
