@@ -281,6 +281,7 @@ footer{margin-top:80px;border-top:4px solid #000;box-shadow:0 -3px 0 var(--org);
         <p>The full Underdog arsenal — all 25 plugins in one bundle: BEASTLINE, BOOM-LIMIT, MAG, GLUE, EQ-8, FX HUB and more. MPC standalone + Windows VST3, presets and Q-Links included.</p>
         <div class="frow"><div class="price">$35<small>MPC + Windows VST3</small></div>
         <button class="btn btn-org" data-add="concrete">Add to cart</button></div>
+        <a class="tut" href="https://www.youtube.com/playlist?list=PLTgfVxelsH8o" target="_blank" rel="noopener" aria-label="Watch the Underdog Plugins tutorial on YouTube">▶ Watch tutorial</a>
       </div>
     </article>
     <article class="fcard">
@@ -290,6 +291,7 @@ footer{margin-top:80px;border-top:4px solid #000;box-shadow:0 -3px 0 var(--org);
         <p>12 current plugins for MPC standalone — EQ-8, MAG, EQ-4, GLUE, SNAP, VINYL, ECHO, REVERB, FILTER, GATE, CHORUS and FX HUB, all in the new panel style. Windows VST3 installer included.</p>
         <div class="frow"><div class="price">$19+<small>$29 suggested · PWYW</small></div>
         <button class="btn btn-org" data-add="bundle">Add to cart</button></div>
+        <a class="tut" href="https://www.youtube.com/playlist?list=PLTgfVxelsH8o" target="_blank" rel="noopener" aria-label="Watch the Underdog FX Bundle tutorial on YouTube">▶ Watch tutorial</a>
       </div>
     </article>
     <article class="fcard">
@@ -299,6 +301,7 @@ footer{margin-top:80px;border-top:4px solid #000;box-shadow:0 -3px 0 var(--org);
         <p>Bass instrument (formerly BASSLINE) — BEASTLINE and POWER tabs, cutoff/resonance/drive/glide/decay/sub, gorilla behind the hazard stripe. Windows VST3 installer included.</p>
         <div class="frow"><div class="price">$19+<small>pay what you want</small></div>
         <button class="btn btn-org" data-add="beastline">Add to cart</button></div>
+        <a class="tut" href="https://youtu.be/n_BGDIsv3hI" target="_blank" rel="noopener" aria-label="Watch the BEASTLINE tutorial on YouTube">▶ Watch tutorial</a>
       </div>
     </article>
     <article class="fcard" id="boom-limit">
@@ -317,6 +320,7 @@ footer{margin-top:80px;border-top:4px solid #000;box-shadow:0 -3px 0 var(--org);
         <p>5 performance effects, 1 finger — FILTER, SPACE, GLITCH, TONE and TAPE STOP, each screen split into 4 effects. Centre ZERO is clean and dry; let go and the marker springs back. MPC standalone + Windows VST3.</p>
         <div class="frow"><div class="price">$12<small>MPC + Windows VST3</small></div>
         <button class="btn btn-org" data-add="kraken">Add to cart</button></div>
+        <a class="tut" href="https://youtu.be/5LaMhyeaCj8" target="_blank" rel="noopener" aria-label="Watch the KRAKEN XYZ tutorial on YouTube">▶ Watch tutorial</a>
       </div>
     </article>
     <article class="fcard" id="eq4free">
@@ -420,10 +424,10 @@ var GUM = {
   eq4:"https://8800719818926.gumroad.com/l/nbqjdz"
 };
 var PRODUCTS = [
- {id:"concrete",name:"CONCRETE BUNDLE",ver:"",cat:"fx",img:"concrete-fx-cover.png",price:35,priceLabel:"$35",sub:"25 plugins · MPC + Windows VST3",buy:GUM.concrete,tag:"25 plugins",
+ {id:"concrete",name:"CONCRETE BUNDLE",ver:"",cat:"fx",img:"concrete-fx-cover.png",price:35,priceLabel:"$35",sub:"25 plugins · MPC + Windows VST3",buy:GUM.concrete,tag:"25 plugins",tutorial:"https://www.youtube.com/playlist?list=PLTgfVxelsH8o",
   desc:"All 25 Underdog plugins in one bundle: BEASTLINE, BOOM KIT, BOOM-LIMIT, CHORUS, CRUNCH-BOX, DUST KEYS, ECHO, EQ-4, EQ-8, FILTER, FINAL-TAPE, FX HUB, GATE, GLUE, KEY FINDER, MAG, MONO-IZER, PRECISION-COMP, PUMP INPUT, PUMP, REVERB, SCRATCH-STOPPER, SNAP, VHS and VINYL. MPC standalone + Windows VST3 installer, presets and Q-Link mapping included.",
   feats:["25 plugins","MPC standalone","Windows VST3 installer included","Presets","Q-Links"]},
- {id:"bundle",name:"FX Bundle",ver:"",cat:"fx",img:"cover.jpg",price:19,priceLabel:"$19+",sub:"$29 suggested",buy:GUM.bundle,tag:"Bestseller",
+ {id:"bundle",name:"FX Bundle",ver:"",cat:"fx",img:"cover.jpg",price:19,priceLabel:"$19+",sub:"$29 suggested",buy:GUM.bundle,tag:"Bestseller",tutorial:"https://www.youtube.com/playlist?list=PLTgfVxelsH8o",
   desc:"All 12 current panels in one pack: EQ-8, MAG, EQ-4, GLUE, SNAP, VINYL, ECHO, REVERB, FILTER, GATE, CHORUS and FX HUB for MPC standalone. Windows VST3 installer included.",
   feats:["12 plugins","MPC standalone","Windows VST3 installer included","Q-Link mapping","Presets"]},
  {id:"eq8",name:"EQ-8",ver:"",cat:"fx",img:"eq8.jpg",inBundle:true,tutorial:"https://youtu.be/0xi0ScK41gg",
@@ -459,13 +463,13 @@ var PRODUCTS = [
  {id:"fxhub",name:"FX HUB",ver:"",cat:"fx",img:"fxhub.jpg",inBundle:true,tutorial:"https://youtu.be/MSqQq5lYLsg",
   desc:"SD-card one-shot sampler with CURRENT/BANK displays, FILES list, pitch, start, decay, level, reverb and delay. 16 built-in FX included.",
   feats:["SD sampler", "16 built-in FX", "Banks"]},
- {id:"beastline",name:"BEASTLINE",ver:"",cat:"inst",img:"beastline.jpg",price:19,priceLabel:"$19+",sub:"pay what you want",buy:GUM.beastline,tag:"Instrument",
+ {id:"beastline",name:"BEASTLINE",ver:"",cat:"inst",img:"beastline.jpg",price:19,priceLabel:"$19+",sub:"pay what you want",buy:GUM.beastline,tag:"Instrument",tutorial:"https://youtu.be/n_BGDIsv3hI",
   desc:"Bass instrument (formerly BASSLINE — same plugin, your presets and projects load as before) with BEASTLINE and POWER tabs: cutoff, resonance, drive, glide, decay, sub, tone, level, punch and env — gorilla panel, column-wise Q-Links. Windows VST3 installer included.",
   feats:["Bass instrument","Gorilla panel","Windows VST3 installer included","Q-Links"]},
  {id:"boomlimit",name:"BOOM-LIMIT",ver:"",cat:"fx",img:"boom-limit.jpg",price:0,priceLabel:"FREE",sub:"free until Jan 12, then $9",buy:GUM.boomlimit,tag:"Free 2 weeks",
   desc:"Brickwall limiter + soft clipper for boom-bap drums and master bus: drive, ceiling, lookahead, release, clip modes, GR metering and presets. Free until Jan 12, then $9. Windows VST3 installer included.",
   feats:["Brickwall limiter","Soft clipper","Free until Jan 12","Windows VST3 installer included","Q-Links"]},
- {id:"kraken",name:"KRAKEN XYZ",ver:"",cat:"fx",img:"kraken.jpg",price:12,priceLabel:"$12",sub:"MPC + Windows VST3",buy:GUM.kraken,tag:"New",
+ {id:"kraken",name:"KRAKEN XYZ",ver:"",cat:"fx",img:"kraken.jpg",price:12,priceLabel:"$12",sub:"MPC + Windows VST3",buy:GUM.kraken,tag:"New",tutorial:"https://youtu.be/5LaMhyeaCj8",
   desc:"5 performance effects under one finger: FILTER, SPACE, GLITCH, TONE and TAPE STOP — every screen split into 4 effects, 20 in total. Centre ZERO is clean and dry; move into a corner to choose the effect, further from centre means more amount, let go and the marker springs back to ZERO. Touch on MPC, mouse on Windows, Z slider, 16 presets. Windows VST3 installer included.",
   feats:["5 modes / 20 effects","XY touch pad","Spring back to ZERO","Windows VST3 installer included","Q-Links"]},
  {id:"eq4",name:"EQ-4 FREE",ver:"",cat:"fx",img:"eq4.jpg",price:0,priceLabel:"$0+",sub:"free download",buy:GUM.eq4,tag:"Free",inBundle:true,tutorial:"https://youtu.be/GBPXLbnUAkM",
