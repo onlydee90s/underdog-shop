@@ -330,6 +330,7 @@ footer{margin-top:80px;border-top:4px solid #000;box-shadow:0 -3px 0 var(--org);
         <p>Free air exciter from the Vocal Bundle — MID AIR presence and HIGH AIR sparkle in parallel, LINK that grabs both knobs where they are and stops both at the end. MPC standalone + Windows VST3.</p>
         <div class="frow"><div class="price">$0+<small>free download</small></div>
         <button class="btn btn-grn" data-add="angeldust">Download free</button></div>
+        <a class="tut" href="https://youtu.be/5pyWbAPW_3o" target="_blank" rel="noopener" aria-label="Watch the ANGEL DUST FREE tutorial on YouTube">▶ Watch tutorial</a>
       </div>
     </article>
     <article class="fcard" id="eq4free">
@@ -394,7 +395,7 @@ footer{margin-top:80px;border-top:4px solid #000;box-shadow:0 -3px 0 var(--org);
       <a href="https://8800719818926.gumroad.com/l/urcmsw" target="_blank" rel="noopener">FX Bundle on Gumroad ↗</a>
       <a href="https://8800719818926.gumroad.com/l/bassline" target="_blank" rel="noopener">BEASTLINE on Gumroad ↗</a>
       <a href="https://8800719818926.gumroad.com/l/boom-limit" target="_blank" rel="noopener">BOOM-LIMIT on Gumroad ↗</a>
-      <a href="GUMROAD_ANGEL_DUST_URL_TODO" target="_blank" rel="noopener">ANGEL DUST FREE on Gumroad ↗</a>
+      <a href="https://underdogshop.gumroad.com/l/angel-dust-free" target="_blank" rel="noopener">ANGEL DUST FREE on Gumroad ↗</a>
       <a href="https://8800719818926.gumroad.com/l/nbqjdz" target="_blank" rel="noopener">EQ-4 FREE on Gumroad ↗</a>
       <a href="#shop">All plugins ↑</a>
     </div>
@@ -431,7 +432,7 @@ var GUM = {
   boomlimit:"https://8800719818926.gumroad.com/l/boom-limit",
   kraken:"https://8800719818926.gumroad.com/l/kraken-xyz",
   concrete:"https://8800719818926.gumroad.com/l/concrete-bundle",
-  angeldust:"GUMROAD_ANGEL_DUST_URL_TODO",
+  angeldust:"https://underdogshop.gumroad.com/l/angel-dust-free",
   eq4:"https://8800719818926.gumroad.com/l/nbqjdz"
 };
 var PRODUCTS = [
@@ -483,7 +484,28 @@ var PRODUCTS = [
  {id:"kraken",name:"KRAKEN XYZ",ver:"",cat:"fx",img:"kraken.jpg",price:12,priceLabel:"$12",sub:"MPC + Windows VST3",buy:GUM.kraken,tag:"New",tutorial:"https://youtu.be/5LaMhyeaCj8",
   desc:"5 performance effects under one finger: FILTER, SPACE, GLITCH, TONE and TAPE STOP — every screen split into 4 effects, 20 in total. Centre ZERO is clean and dry; move into a corner to choose the effect, further from centre means more amount, let go and the marker springs back to ZERO. Touch on MPC, mouse on Windows, Z slider, 16 presets. Windows VST3 installer included.",
   feats:["5 modes / 20 effects","XY touch pad","Spring back to ZERO","Windows VST3 installer included","Q-Links"]},
- {id:"angeldust",name:"ANGEL DUST FREE",ver:"",cat:"fx",img:"angel-dust.jpg",price:0,priceLabel:"$0+",sub:"free download",buy:GUM.angeldust,tag:"Free",
+ {id:"finaltape",name:"FINAL-TAPE",ver:"",cat:"fx",img:"final-tape.jpg",inConcrete:true,tutorial:"https://youtu.be/0qV17umEIUw",
+  desc:"Mastering tape saturation for the final bus: drive, tone, glue and output with presets like Boom Bap Master. In the Concrete FX Bundle. MPC standalone + Windows VST3.",
+  feats:["Tape saturation","Master bus","Q-Links"]},
+ {id:"crunchbox",name:"CRUNCH-BOX",ver:"",cat:"fx",img:"crunch-box.jpg",inConcrete:true,tutorial:"https://youtu.be/Qol9uxCzHLo",
+  desc:"Classic sampler crunch in SP-1200, MPC60 and S950 flavours: grit, filter and mix for dusty drums and samples. In the Concrete FX Bundle. MPC standalone + Windows VST3.",
+  feats:["SP-1200 / MPC60 / S950","Sampler grit","Q-Links"]},
+ {id:"monoizer",name:"MONO-IZER",ver:"",cat:"fx",img:"mono-izer.jpg",inConcrete:true,tutorial:"https://youtu.be/roHROBxAjTI",
+  desc:"Mono/stereo width control: fold the low end to mono, keep the top wide, check your mix in mono. In the Concrete FX Bundle. MPC standalone + Windows VST3.",
+  feats:["Mono bass","Width control","Q-Links"]},
+ {id:"pump",name:"PUMP",ver:"",cat:"fx",img:"pump.jpg",inConcrete:true,tutorial:"https://youtu.be/oLRW-r9zkVo",
+  desc:"Sidechain-style ducking that breathes with the kick, paired with PUMP INPUT. In the Concrete FX Bundle. MPC standalone + Windows VST3.",
+  feats:["Ducking","Kick-driven pump","Q-Links"]},
+ {id:"pumpinput",name:"PUMP INPUT",ver:"",cat:"fx",img:"pump-input.jpg",inConcrete:true,tutorial:"https://youtu.be/oLRW-r9zkVo",
+  desc:"The trigger half of the PUMP pair: feed it the kick and PUMP ducks the rest around it. In the Concrete FX Bundle. MPC standalone + Windows VST3.",
+  feats:["Trigger input","PUMP pair","Q-Links"]},
+ {id:"precisioncomp",name:"PRECISION-COMP",ver:"",cat:"fx",img:"precision-comp.jpg",inConcrete:true,tutorial:"https://youtu.be/wUiO3yjV_ig",
+  desc:"Surgical compressor with four styles — Clean, Classic VCA, Opto and Punch — range cap, parallel mix and GR metering. In the Concrete FX Bundle. MPC standalone + Windows VST3.",
+  feats:["4 styles","Parallel mix","Q-Links"]},
+ {id:"scratchstopper",name:"SCRATCH-STOPPER",ver:"",cat:"fx",img:"scratch-stopper.jpg",inConcrete:true,tutorial:"https://youtu.be/JF2honROEmk",
+  desc:"Turntable performance effect: tape stop, backspin and half speed under one trigger, with quantize. In the Concrete FX Bundle. MPC standalone + Windows VST3.",
+  feats:["Tape stop","Backspin","Half speed"]},
+ {id:"angeldust",name:"ANGEL DUST FREE",ver:"",cat:"fx",img:"angel-dust.jpg",price:0,priceLabel:"$0+",sub:"free download",buy:GUM.angeldust,tag:"Free",tutorial:"https://youtu.be/5pyWbAPW_3o",
   desc:"Free parallel air exciter from the Vocal Bundle: MID AIR presence and HIGH AIR sparkle with soft saturation, LINK that grabs both knobs exactly where they are, keeps your offset and stops both at the end, TRIM, live AIR BANDS curve and 8 presets. Windows VST3 installer included.",
   feats:["MID AIR + HIGH AIR","LINK with offset","Free","Windows VST3 installer included","Q-Links"]},
  {id:"eq4",name:"EQ-4 FREE",ver:"",cat:"fx",img:"eq4.jpg",price:0,priceLabel:"$0+",sub:"free download",buy:GUM.eq4,tag:"Free",inBundle:true,tutorial:"https://youtu.be/GBPXLbnUAkM",
@@ -496,7 +518,7 @@ var cart = [], filter = "all", query = "";
 
 function priceHtml(p){
   if(p.buy) return '<span class="cprice">'+p.priceLabel+'</span>';
-  if(p.inBundle) return '<span class="cprice dim">in the FX Bundle</span>';
+  if(p.inConcrete) return '<span class="cprice dim">in the Concrete FX Bundle</span>';
   return '<span class="cprice dim">in the FX Bundle</span>';
 }
 function render(){
@@ -542,11 +564,11 @@ function openModal(id){
   document.getElementById("mDesc").textContent=p.desc;
   document.getElementById("mFeats").innerHTML=p.feats.map(function(f){return '<span class="badge">'+f+'</span>'}).join("");
   document.getElementById("mPrice").innerHTML = p.buy ? p.priceLabel+'<small>'+p.sub+'</small>'
-    : '<span style="font-size:1.15rem">'+(p.inBundle?'In the FX Bundle':'in the FX Bundle')+'</span>';
+    : '<span style="font-size:1.15rem">'+(p.inConcrete?'In the Concrete FX Bundle':'In the FX Bundle')+'</span>';
   document.getElementById("mCta").innerHTML = p.buy
     ? '<button class="btn '+(p.price===0?'btn-grn':'btn-org')+'" data-add="'+p.id+'">'+(p.price===0?'Download free':'Add to cart')+'</button>'
-    : (p.inBundle ? '<button class="btn btn-org" data-add="bundle">Get the whole Bundle</button>'
-                  : '<a class="btn btn-org" href="'+GUM.bundle+'" target="_blank" rel="noopener">FX Bundle on Gumroad ↗</a>');
+    : (p.inConcrete ? '<button class="btn btn-org" data-add="concrete">Get the Concrete FX Bundle</button>'
+      : '<button class="btn btn-org" data-add="bundle">Get the whole Bundle</button>');
   modal.hidden=false; void modal.offsetWidth;
   scrim.classList.add("on"); modal.classList.add("on");
 }
